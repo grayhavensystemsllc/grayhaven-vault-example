@@ -740,10 +740,12 @@ observability:
   grafana_cloud:
     enabled: true
     logs_enabled: true
+    alloy_version: "1.2.3"
 ```
 
 - `grafana_cloud.enabled`: enables Grafana Cloud metrics and managed alert rules.
 - `grafana_cloud.logs_enabled`: enables log shipping when Grafana Cloud is enabled.
+- `grafana_cloud.alloy_version`: approved Grafana Alloy version (major.minor.patch).
 
 Production monitoring policy also includes:
 

@@ -3,6 +3,7 @@ observability:
   grafana_cloud:
     enabled: true
     logs_enabled: true
+    alloy_version: "1.2.3"
   alerting:
     initial_silence_minutes: 15
     thresholds:
